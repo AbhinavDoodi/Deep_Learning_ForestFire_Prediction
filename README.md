@@ -25,6 +25,8 @@ As we can see there are no missing values in the given dataset of forest fires
 scatterplots and distributions of numerical features to see how they may affect the output ‘area’
 Boxplot of how categorical column day affects the outcome
 Boxplot of how categorical column month affects the outcome
+
+
 CATEGORICAL DATA: 
 Categorical Variables are of two types: Nominal and Ordinal
 Nominal: The categories do not have any numeric ordering between them. They don’t have any ordered relationship between each of them. Examples: Male or Female, any color
@@ -43,6 +45,8 @@ If we use this method to get dummies then in place of categorical data we get th
 importing label encoder and one hot encoder
 Handling categorical data of column month
 Handling categorical data of column day
+
+
 TRAINING THE MODEL:
 Splitting the data: after the preprocessing is done then the data is split into train and test set
 In  Deep Learning in order to access the performance of the classifier. You train the classifier using a ‘training set’ and then test the performance of your classifier on an unseen ‘test set’. An important point to note is that during training the classifier only uses the training set. The test set must not be used during the training of the classifier. The test set will only be available during the testing of the classifier. 
@@ -52,8 +56,13 @@ The amount or percentage of Splitting can be taken as specified (i.e. train data
 First we need to identify the input and output variables and we need to separate the input set and output set
 In scikit learn library we have a package called model_selection in which the train_test_split method is available. we need to import this method
 This method splits the input and output data to train and test based on the percentage specified
+
 Building the model (using splitting):
+
 MLP(Multi-layer Perceptron) Regressor using Tenssorflow and keras
+
 First, we have to retrieve the input and output sets from the given dataset ExploreData
+
 Making prediction
+
 Evaluation
